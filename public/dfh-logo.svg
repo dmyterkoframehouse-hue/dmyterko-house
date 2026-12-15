@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 120" role="img" aria-labelledby="t">
+  <title id="t">DFH — Dmyterko Frame House</title>
+  <path d="M22 50 77 13l34 23 34-23 55 37" fill="none" stroke="#c87732" stroke-width="9" stroke-linecap="square"/>
+  <path d="m111 36 34 23 55-37 57 38" fill="none" stroke="#3e6e50" stroke-width="9" stroke-linecap="square"/>
+  <text x="20" y="92" fill="#183c2e" font-family="Georgia,serif" font-size="57" font-weight="700" letter-spacing="7">DFH</text>
+  <text x="21" y="113" fill="#6c5542" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2.2">DMYTERKO FRAME HOUSE</text>
+</svg>

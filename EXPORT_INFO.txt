@@ -1,0 +1,11 @@
+Dmyterko House production source export
+
+Production domain: https://dmyterkohouse.com.ua/
+Project slug: dmyterko-house
+Production deployment ID: appgdep_6ae5e5f920d08191817495f28f2044c1
+Published version: 30
+Published version ID: appgprj_6a81ee052d2c8191b07eabd7c4274b82~appgver_7a67bf83ea1881919aee6cd55788eb13
+Source commit: 68e06b1d2d01d4bc4e8b15258301f88447100e84
+Export date: 2026-12-15
+
+The project source was exported directly from the Git commit recorded by the active, successful production deployment. No website files were rebuilt, restored, changed, or redeployed for this export. Git history, node_modules, generated font cache (.vinext), and TypeScript incremental cache were excluded. The repository README and original public photos, graphics, logos, styles, SEO files, routes, and project configuration are included.

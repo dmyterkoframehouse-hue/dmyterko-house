@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dmyterkohouse.com.ua/sitemap.xml

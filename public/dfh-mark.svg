@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 95" role="img" aria-labelledby="t">
+  <title id="t">DFH</title>
+  <path d="M8 39 48 11l27 18 27-18 40 28" fill="none" stroke="#c87732" stroke-width="7"/>
+  <path d="m75 29 27 18 40-28" fill="none" stroke="#3e6e50" stroke-width="7"/>
+  <text x="8" y="87" fill="#183c2e" font-family="Georgia,serif" font-size="49" font-weight="700" letter-spacing="5">DFH</text>
+</svg>
