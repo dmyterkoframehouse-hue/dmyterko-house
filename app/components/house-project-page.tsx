@@ -9,9 +9,10 @@ export function HouseProjectPage({project:p}:{project:HouseProject}){
   const specs:[string,string][] = [
     ["Габарити будинку", `${fmtArea(p.width)} × ${fmtArea(p.length)} м`],
     ["Кількість поверхів", String(p.floors)],
-    ["Спальні", String(p.bedrooms)],
+    ["Житлові кімнати", String(p.livingRooms)],
     ["Санвузли", String(p.bathrooms)],
-    ["Висота поверху", `${fmtArea(p.floorHeight)} м`],
+    ["Висота приміщень", `${p.floorHeight} м`],
+    ...(p.extraSpecs ?? []),
   ];
   return <main className="hp-page">
     <InnerHeader/>
@@ -23,17 +24,18 @@ export function HouseProjectPage({project:p}:{project:HouseProject}){
         <aside className="hp-spec">
           <h1>{p.title}</h1>
           <p className="hp-area"><strong>{fmtArea(p.footprint)}&nbsp;м²</strong><span>площа забудови</span></p>
-          <p className="hp-useful"><b>{fmtArea(useful)}&nbsp;м²</b> корисна площа приміщень</p>
+          <p className="hp-useful"><b>{fmtArea(useful)}&nbsp;м²</b> загальна площа приміщень</p>
           <h2>Характеристики будинку</h2>
           <dl>{specs.map(([k,v])=><div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
           <Link className="button button-gold" href="/kontakty#estimate">Розрахувати цей будинок <b>→</b></Link>
         </aside>
       </div>
       <p className="hp-lead">{p.lead}</p>
+      {p.gallery && p.gallery.length>0 && <div className="hp-gallery">{p.gallery.map((g,i)=><a key={g} href={g} target="_blank" rel="noopener"><img src={g.replace(/\.webp$/,"-thumb.webp")} alt={`${p.title} — візуалізація ${i+2}`} loading="lazy"/></a>)}</div>}
     </section>
 
     {p.plans.map(f=><section className="hp-plan" key={f.title}>
-      <div className="hp-plan-image"><h2>{f.title}</h2><a href={f.image} target="_blank" rel="noopener"><img src={f.image} alt={`${p.title}: ${f.title.toLowerCase()}`} loading="lazy"/></a><small>Натисніть, щоб відкрити план у повному розмірі</small></div>
+      <div className="hp-plan-image"><h2>{f.title}</h2><a href={f.image} target="_blank" rel="noopener"><img src={f.image} alt={`${p.title}: ${f.title.toLowerCase()}`} loading="lazy"/></a><small>Натисніть, щоб відкрити план у повному розмірі. Площі приміщень — по внутрішньому контуру.</small></div>
       <div className="hp-expl">
         <h3>Експлікація приміщень</h3>
         <table><thead><tr><th>№</th><th>Назва</th><th>Площа, м²</th></tr></thead>

@@ -979,3 +979,7 @@ footer small a { color: inherit; text-decoration: underline; }
   .hp-top { padding-top:90px; }
   .hp-expl h3 { margin-top:0; }
 }
+.hp-gallery { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; margin-top:22px; }
+.hp-gallery img { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:10px; transition:opacity .2s ease; }
+.hp-gallery a:hover img { opacity:.85; }
+@media (max-width: 900px) { .hp-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); } }

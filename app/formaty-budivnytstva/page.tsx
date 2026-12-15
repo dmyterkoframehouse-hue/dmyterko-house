@@ -39,7 +39,7 @@ export default function BuildingFormatsPage(){
       <div className="hp-catalog-grid">{projects.map(p=><Link className="hp-card" key={p.slug} href={`/proekty/${p.slug}`}>
         <img src={p.render} alt={`${p.title} — візуалізація`} loading="lazy"/>
         <div><h3>{p.title}{p.sample && <span className="hp-card-badge">зразок</span>}</h3>
-        <p>{fmtArea(p.footprint)}&nbsp;м² забудови · {fmtArea(usefulArea(p))}&nbsp;м² корисної · {p.floors}&nbsp;пов. · {p.bedrooms}&nbsp;спальні</p>
+        <p>{fmtArea(p.footprint)}&nbsp;м² забудови · {fmtArea(usefulArea(p))}&nbsp;м² загальна · {p.floors}&nbsp;пов. · {p.livingRooms}&nbsp;кімнати</p>
         <b>Переглянути проєкт →</b></div>
       </Link>)}</div>
     </section>}

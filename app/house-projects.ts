@@ -17,10 +17,12 @@ export type HouseProject = {
   length: number;
   footprint: number;           // площа забудови за кресленням, м²
   floors: number;
-  floorHeight: number;         // висота поверху, м
-  bedrooms: number;
+  floorHeight: string;         // висота приміщень, м (напр. "2,50 / 2,80")
+  livingRooms: number;         // житлові кімнати (без кухні-вітальні)
   bathrooms: number;
   contourAreas?: number[];     // площа по зовнішньому контуру кожного поверху (для ціни); за замовчуванням footprint × floors
+  extraSpecs?: [string, string][];
+  gallery?: string[];          // додаткові візуалізації (файл без -thumb; мініатюра <назва>-thumb.webp)
   plans: FloorPlan[];
   facades: Facade[];
   relatedObject?: {title: string; href: string};
@@ -28,37 +30,50 @@ export type HouseProject = {
 
 export const houseProjects: HouseProject[] = [
   {
-    slug: "zrazok",
-    title: "Проєкт 64",
+    slug: "proekt-104",
+    title: "Проєкт 104",
     published: true,
-    sample: true,
-    lead: "Одноповерховий будинок з двома спальнями та кухнею-вітальнею. Зразок шаблону сторінки: дані умовні.",
-    render: "/projects/zrazok/render.webp",
-    width: 8,
-    length: 8,
-    footprint: 64,
-    floors: 1,
-    floorHeight: 2.5,
-    bedrooms: 2,
+    lead: "Двоповерховий каркасний будинок загальною площею 104,18 м² з чотирьохскатним дахом. На першому поверсі — простора кухня-вітальня 37,66 м² з панорамним склінням, кімната, гардероб, санвузол і тамбур; на другому — дві кімнати, гардероб, санвузол і коридор.",
+    render: "/projects/proekt-104/vizualizatsiia-1.webp",
+    width: 8.704,
+    length: 8.704,
+    footprint: 75.75,
+    floors: 2,
+    floorHeight: "2,50 / 2,80",
+    livingRooms: 3,
     bathrooms: 2,
-    plans: [{
-      title: "План першого поверху",
-      image: "/projects/zrazok/plan.webp",
-      rooms: [
-        {name: "Тамбур", area: 2.40},
-        {name: "Вітальня", area: 13.88},
-        {name: "Спальня", area: 11.84},
-        {name: "Спальня", area: 10.26},
-        {name: "Кухня", area: 4.91},
-        {name: "Санвузол", area: 4.00},
-        {name: "Туалет", area: 3.00},
-      ],
-    }],
+    contourAreas: [75.76, 79.72], // 1 пов.: 8,704×8,704; 2 пов.: 8,854×9,004 — за габаритами з планів
+    extraSpecs: [["Дах", "чотирьохскатний, металопрофіль"], ["Фасад", "штукатурка, дерев’яні ламелі"]],
+    gallery: [2,3,4,5,6].map(n => `/projects/proekt-104/vizualizatsiia-${n}.webp`),
+    plans: [
+      {
+        title: "План першого поверху",
+        image: "/projects/proekt-104/plan-1-poverkh.webp",
+        rooms: [
+          {name: "Кімната", area: 10.28},
+          {name: "Гардероб", area: 2.86},
+          {name: "Кухня-вітальня", area: 37.66},
+          {name: "Санвузол", area: 6.12},
+          {name: "Тамбур", area: 3.62},
+        ],
+      },
+      {
+        title: "План другого поверху",
+        image: "/projects/proekt-104/plan-2-poverkh.webp",
+        rooms: [
+          {name: "Кімната №1", area: 10.04},
+          {name: "Гардероб", area: 5.77},
+          {name: "Санвузол", area: 4.71},
+          {name: "Кімната №2", area: 16.67},
+          {name: "Коридор", area: 6.45},
+        ],
+      },
+    ],
     facades: [
-      {label: "Фасад 1–2", image: "/projects/zrazok/fasad-1-2.webp"},
-      {label: "Фасад А–Б", image: "/projects/zrazok/fasad-a-b.webp"},
-      {label: "Фасад 2–1", image: "/projects/zrazok/fasad-2-1.webp"},
-      {label: "Фасад Б–А", image: "/projects/zrazok/fasad-b-a.webp"},
+      {label: "Фасад 1–5", image: "/projects/proekt-104/fasad-1-5.webp"},
+      {label: "Фасад 5–1", image: "/projects/proekt-104/fasad-5-1.webp"},
+      {label: "Фасад А–В", image: "/projects/proekt-104/fasad-a-v.webp"},
+      {label: "Фасад В–А", image: "/projects/proekt-104/fasad-v-a.webp"},
     ],
   },
 ];
