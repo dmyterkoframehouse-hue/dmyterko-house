@@ -914,3 +914,4 @@ footer small a { color: inherit; text-decoration: underline; }
 .policy-body p, .policy-body li { color: var(--muted); line-height: 1.8; }
 .policy-body ul { padding-left: 20px; }
 .policy-body a { color: var(--accent); text-decoration: underline; }
+.prices-conditions .prices-area { color:var(--ink); margin:0 0 14px; }
