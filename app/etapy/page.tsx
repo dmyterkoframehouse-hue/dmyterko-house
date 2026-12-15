@@ -1,7 +1,7 @@
 import type {Metadata} from "next";
 import {InnerHeader,SiteFooter} from "../components/site-chrome";
 import {steps,faq} from "../site-content";
-export const metadata:Metadata={title:"Етапи співпраці | DFH",description:"Від першої розмови до монтажу будинку: погоджуємо обсяг, матеріали, вартість і терміни.",alternates:{canonical:"/etapy"},openGraph:{title:"Етапи співпраці | DFH",description:"Від першої розмови до монтажу будинку: погоджуємо обсяг, матеріали, вартість і терміни.",url:"/etapy"}};
+export const metadata:Metadata={title:"Етапи співпраці | Dmyterko Frame House",description:"Від першої розмови до монтажу будинку: погоджуємо обсяг, матеріали, вартість і терміни.",alternates:{canonical:"/etapy"},openGraph:{title:"Етапи співпраці | Dmyterko Frame House",description:"Від першої розмови до монтажу будинку: погоджуємо обсяг, матеріали, вартість і терміни.",url:"/etapy"}};
 function SectionTitle({eyebrow,title,text,light=false}:{eyebrow:string;title:string;text?:string;light?:boolean}) {
   return <div className={`section-title ${light?"light":""}`}>
     <p className="eyebrow">{eyebrow}</p>

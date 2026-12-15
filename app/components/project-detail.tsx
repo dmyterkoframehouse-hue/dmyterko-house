@@ -46,7 +46,7 @@ export function ProjectDetail({project}:{project: ProjectPage}) {
         <h1>{project.title}</h1>
         <p className="detail-location">{project.location}</p>
         <p className="detail-intro">{project.intro}</p>
-        <Link className="button button-gold" href="/kontakty#estimate">Обговорити мій будинок <b>↗</b></Link>
+        <Link className="button button-gold" href="/kontakty#estimate">Обговорити мій будинок <b>→</b></Link>
       </div>
       <figure className="detail-hero-image">
         <img src={cover.src} alt={`${project.title} — ${cover.label}`} decoding="async"/>
@@ -86,7 +86,7 @@ export function ProjectDetail({project}:{project: ProjectPage}) {
 
     <section className="detail-cta">
       <div><p className="eyebrow">Плануєте будівництво?</p><h2>Прорахуємо ваш проєкт</h2><p>Уточнимо площу, ділянку й потрібний обсяг робіт та підготуємо індивідуальну пропозицію.</p></div>
-      <div className="detail-cta-actions"><Link className="button button-gold" href="/kontakty#estimate">Отримати розрахунок <b>↗</b></Link><Link className="detail-back" href="/obiekty">← Усі об’єкти</Link></div>
+      <div className="detail-cta-actions"><Link className="button button-gold" href="/kontakty#estimate">Отримати розрахунок <b>→</b></Link><Link className="detail-back" href="/obiekty">← Усі об’єкти</Link></div>
     </section>
 
     <SiteFooter/>

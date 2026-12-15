@@ -1,7 +1,7 @@
 import type {Metadata} from "next";
 import {InnerHeader,SiteFooter} from "../components/site-chrome";
 import {technologySteps,wallLayers} from "../site-content";
-export const metadata:Metadata={title:"Технологія будівництва | DFH",description:"Канадська каркасна технологія: суха стругана дошка, жорсткість конструкції, утеплення та герметичність.",alternates:{canonical:"/tekhnolohiia"},openGraph:{title:"Технологія будівництва | DFH",description:"Канадська каркасна технологія: суха стругана дошка, жорсткість конструкції, утеплення та герметичність.",url:"/tekhnolohiia"}};
+export const metadata:Metadata={title:"Технологія будівництва | Dmyterko Frame House",description:"Канадська каркасна технологія: суха стругана дошка, жорсткість конструкції, утеплення та герметичність.",alternates:{canonical:"/tekhnolohiia"},openGraph:{title:"Технологія будівництва | Dmyterko Frame House",description:"Канадська каркасна технологія: суха стругана дошка, жорсткість конструкції, утеплення та герметичність.",url:"/tekhnolohiia"}};
 function SectionTitle({eyebrow,title,text,light=false}:{eyebrow:string;title:string;text?:string;light?:boolean}) {
   return <div className={`section-title ${light?"light":""}`}>
     <p className="eyebrow">{eyebrow}</p>

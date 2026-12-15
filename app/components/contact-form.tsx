@@ -65,7 +65,7 @@ return (<section className="estimate" id="estimate">
   disabled={formStatus === "sending"}
 >
   {formStatus === "sending" ? "Надсилання..." : "Надіслати заявку"}
-  <b>↗</b>
+  <b>→</b>
 </button>
 
 {formStatus === "success" && (

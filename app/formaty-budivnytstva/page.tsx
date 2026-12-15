@@ -24,7 +24,7 @@ export default function BuildingFormatsPage(){
         <p className="eyebrow">Колекція Dmyterko Frame House</p>
         <h1>Оберіть проєкт свого дому</h1>
         <p className="turnkey-lead">Перегляньте будинки від архітектора, порівняйте планування та початкову вартість. Якщо проєкт вам сподобається — допоможемо адаптувати його під вашу ділянку й побажання.</p>
-        <Link className="button button-gold" href="/kontakty#estimate">Обговорити обраний проєкт <b>↗</b></Link>
+        <Link className="button button-gold" href="/kontakty#estimate">Обговорити обраний проєкт <b>→</b></Link>
       </div>
       <figure className="detail-hero-image">
         <img src="/photos/hero-visualization.webp" alt="Візуалізація будинку Dmyterko Frame House" loading="eager"/>
@@ -44,7 +44,7 @@ export default function BuildingFormatsPage(){
 
     <section className="objects-cta turnkey-cta">
       <div><p className="eyebrow">Сподобався проєкт?</p><h2>Обговорімо його для вашої ділянки</h2><p>Підкажемо, які зміни потрібні, узгодимо склад робіт і підготуємо точний розрахунок.</p></div>
-      <Link className="button button-dark" href="/kontakty#estimate">Запитати про проєкт <b>↗</b></Link>
+      <Link className="button button-dark" href="/kontakty#estimate">Запитати про проєкт <b>→</b></Link>
     </section>
     <SiteFooter/>
   </main>;

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "article",
     url: "/kanadskyi-dosvid",
-    title: "Канадський досвід і Canadian framing | DFH",
+    title: "Канадський досвід і Canadian framing | Dmyterko Frame House",
     description: "Практичний досвід роботи в Канаді та підхід до будівництва каркасних будинків у Львівській області.",
     images: [{url: canadaMainImage, alt: "Канадський досвід каркасного будівництва"}],
   },
@@ -64,7 +64,7 @@ export default function CanadianExperiencePage() {
 
     <section className="detail-cta">
       <div><p className="eyebrow">Будуємо на практиці</p><h2>Плануєте каркасний будинок?</h2><p>Обговоримо ваш проєкт, площу, ділянку та потрібний формат робіт.</p></div>
-      <div className="detail-cta-actions"><Link className="button button-gold" href="/kontakty#estimate">Отримати розрахунок <b>↗</b></Link><Link className="detail-back" href="/obiekty">Наші об’єкти</Link></div>
+      <div className="detail-cta-actions"><Link className="button button-gold" href="/kontakty#estimate">Отримати розрахунок <b>→</b></Link><Link className="detail-back" href="/obiekty">Наші об’єкти</Link></div>
     </section>
 
     <SiteFooter/>

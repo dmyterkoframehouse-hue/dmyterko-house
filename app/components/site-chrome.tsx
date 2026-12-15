@@ -55,7 +55,7 @@ export function SiteFooter() {
   return <>
     <footer id="contacts">
       <div className="footer-main"><SiteLogo inverse/><p>Каркасні будинки за канадською технологією у Львові та області.</p></div>
-      <div className="footer-col"><b>Навігація</b><Link prefetch={false} href="/tekhnolohiia">Технологія</Link><Link prefetch={false} href="/tsiny">Ціни</Link><Link prefetch={false} href="/formaty-budivnytstva">Проєкти будинків</Link><Link prefetch={false} href="/obiekty">Наші об’єкти</Link><Link prefetch={false} href="/kanadskyi-dosvid">Досвід у Канаді</Link></div>
+      <div className="footer-col"><b>Навігація</b><Link prefetch={false} href="/tekhnolohiia">Технологія</Link><Link prefetch={false} href="/tsiny">Ціни</Link><Link prefetch={false} href="/formaty-budivnytstva">Проєкти будинків</Link><Link prefetch={false} href="/obiekty">Наші об’єкти</Link><Link prefetch={false} href="/kanadskyi-dosvid">Досвід у Канаді</Link><Link prefetch={false} href="/etapy">Етапи</Link><Link prefetch={false} href="/kontakty">Контакти</Link></div>
       <div className="footer-col"><b>Контакти</b><a href={`tel:${info.phone1Raw}`}>{info.phone1}</a><a href={`mailto:${info.email}`}>{info.email}</a><b className="footer-social-heading">Ми в соцмережах</b>{socialLinks.map(({name,href}) => <a key={name} href={href} target="_blank" rel="noopener noreferrer">{name} ↗</a>)}</div>
       <small>© {new Date().getFullYear()} Dmyterko Frame House · {info.workArea}</small>
     </footer>

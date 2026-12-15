@@ -4,13 +4,13 @@ import {InnerHeader, SiteFooter} from "../components/site-chrome";
 import {projectPages} from "../project-pages";
 
 export const metadata: Metadata = {
-  title: "Наші об’єкти — каркасні будинки у Львові та області | DFH",
+  title: "Наші об’єкти — каркасні будинки у Львові та області | Dmyterko Frame House",
   description: "Каркасні будинки Dmyterko Frame House у Львові, Дорошеві й Орявчику та дерев’яна тераса. Фото готових об’єктів і етапів будівництва.",
   alternates: {canonical: "/obiekty"},
   openGraph: {
     type: "website",
     url: "/obiekty",
-    title: "Наші об’єкти — каркасні будинки | DFH",
+    title: "Наші об’єкти — каркасні будинки | Dmyterko Frame House",
     description: "Будинки у Львові, Дорошеві й Орявчику та дерев’яна тераса у Львівській області.",
     images: [{url: projectPages[0].images[projectPages[0].coverIndex].src, alt: projectPages[0].title}],
   },
@@ -56,7 +56,7 @@ export default function ProjectsPage() {
             <p className="object-card-location">{project.location}</p>
             <p>{project.intro}</p>
             <div className="object-card-meta"><span>{project.images.length} фото</span><span>{project.meta}</span></div>
-            <Link className="button button-dark" href={project.href}>Переглянути об’єкт <b>↗</b></Link>
+            <Link className="button button-dark" href={project.href}>Переглянути об’єкт <b>→</b></Link>
           </div>
         </article>;
       })}
@@ -64,7 +64,7 @@ export default function ProjectsPage() {
 
     <section className="objects-cta">
       <div><p className="eyebrow">Ваш майбутній будинок</p><h2>Є проєкт або лише ідея?</h2><p>Розкажіть про ділянку, площу та бажаний результат — підготуємо розрахунок під ваші умови.</p></div>
-      <Link className="button button-gold" href="/kontakty#estimate">Отримати розрахунок <b>↗</b></Link>
+      <Link className="button button-gold" href="/kontakty#estimate">Отримати розрахунок <b>→</b></Link>
     </section>
 
     <SiteFooter/>

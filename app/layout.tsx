@@ -12,8 +12,8 @@ const manrope = Manrope({
 
 export const metadata:Metadata = {
   metadataBase: new URL("https://dmyterkohouse.com.ua"),
-  title:"Каркасні будинки Львів — будівництво та ціни | DFH",
-  description:"Каркасні будинки у Львові та області для постійного проживання за канадською технологією. Монтаж від 5 000 грн/м², каркасний комплекс і теплий контур.",
+  title:"Каркасні будинки Львів — будівництво та ціни | Dmyterko Frame House",
+  description:"Каркасні будинки у Львові та області для постійного проживання за канадською технологією. Монтаж від 5 000 грн/м², каркасний комплекс і теплий контур.",
   alternates:{canonical:"/"},
   robots:{index:true,follow:true},
   openGraph:{
@@ -21,7 +21,7 @@ export const metadata:Metadata = {
     locale:"uk_UA",
     url:"/",
     siteName:"Dmyterko Frame House",
-    title:"Каркасні будинки Львів — будівництво та ціни | DFH",
+    title:"Каркасні будинки Львів — будівництво та ціни | Dmyterko Frame House",
     description:"Каркасні будинки у Львові та області для постійного проживання за канадською технологією. Монтаж, каркасний комплекс і теплий контур.",
   },
 };
@@ -34,7 +34,7 @@ const localBusiness = {
   image:"https://dmyterkohouse.com.ua/photos/hero-house.webp",
   telephone:"+380998212995",
   email:"dmyterko.frame.house@gmail.com",
-  priceRange:"від 5 000 грн/м²",
+  priceRange:"від 5 000 грн/м²",
   description:"Будівництво каркасних будинків для постійного проживання у Львові та Львівській області за канадською технологією.",
   address:{
     "@type":"PostalAddress",
@@ -48,7 +48,7 @@ const localBusiness = {
   ],
   sameAs:[
     "https://www.instagram.com/dmyterko_frame_house/",
-    "https://www.facebook.com/profile.php?id=61584276672706&locale=ru_RU",
+    "https://www.facebook.com/profile.php?id=61584276672706",
     "https://www.tiktok.com/@frame_house",
   ],
 };
