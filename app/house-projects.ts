@@ -32,7 +32,7 @@ export type HouseProject = {
 export const houseProjects: HouseProject[] = [
   {
     slug: "proekt-104",
-    title: "Проєкт 104",
+    title: "Проєкт 1",
     published: true,
     lead: "Двоповерховий каркасний будинок загальною площею 104,18 м² з чотирьохскатним дахом. На першому поверсі — простора кухня-вітальня 37,66 м² з панорамним склінням, кімната, гардероб, санвузол і тамбур; на другому — дві кімнати, гардероб, санвузол і коридор.",
     render: "/projects/proekt-104/vizualizatsiia-1.webp",
