@@ -20,6 +20,7 @@ export type HouseProject = {
   floorHeight: string;         // висота приміщень, м (напр. "2,50 / 2,80")
   livingRooms: number;         // житлові кімнати (без кухні-вітальні)
   bathrooms: number;
+  showPrice?: boolean;         // true — показати орієнтовні суми за стартовими цінами
   contourAreas?: number[];     // площа по зовнішньому контуру кожного поверху (для ціни); за замовчуванням footprint × floors
   extraSpecs?: [string, string][];
   gallery?: string[];          // додаткові візуалізації (файл без -thumb; мініатюра <назва>-thumb.webp)
@@ -42,7 +43,7 @@ export const houseProjects: HouseProject[] = [
     floorHeight: "2,50 / 2,80",
     livingRooms: 3,
     bathrooms: 2,
-    contourAreas: [75.76, 79.72], // 1 пов.: 8,704×8,704; 2 пов.: 8,854×9,004 — за габаритами з планів
+    showPrice: false,            // другий поверх неповноцінний (високі стіни) — рахуємо лише індивідуально
     extraSpecs: [["Дах", "чотирьохскатний, металопрофіль"], ["Фасад", "штукатурка, дерев’яні ламелі"]],
     gallery: [2,3,4,5,6].map(n => `/projects/proekt-104/vizualizatsiia-${n}.webp`),
     plans: [

@@ -50,7 +50,7 @@ export function HouseProjectPage({project:p}:{project:HouseProject}){
       <div className="hp-facade-grid">{p.facades.map(f=><figure key={f.label}><a href={f.image} target="_blank" rel="noopener"><img src={f.image} alt={`${p.title}: ${f.label}`} loading="lazy"/></a><figcaption>{f.label}</figcaption></figure>)}</div>
     </section>
 
-    <section className="hp-price">
+    {p.showPrice ? <section className="hp-price">
       <div>
         <p className="eyebrow">Орієнтовна вартість</p>
         <h2>Скільки коштує цей будинок</h2>
@@ -58,7 +58,14 @@ export function HouseProjectPage({project:p}:{project:HouseProject}){
       </div>
       <div className="hp-price-grid">{packages.map(pk=><article key={pk.name}><h3>{pk.name}</h3><p>{pk.note}</p><strong>від {fmtMoney(pk.rate*priceArea)}&nbsp;грн</strong></article>)}</div>
       <div className="hp-price-actions"><Link className="button button-gold" href="/kontakty#estimate">Отримати точний розрахунок <b>→</b></Link><Link className="detail-back" href="/tsiny">Що входить у пакети</Link>{p.relatedObject && <Link className="detail-back" href={p.relatedObject.href}>{p.relatedObject.title}</Link>}</div>
-    </section>
+    </section> : <section className="hp-price">
+      <div>
+        <p className="eyebrow">Вартість</p>
+        <h2>Розрахуємо цей будинок для вашої ділянки</h2>
+        <p>Вартість залежить від комплектації, висоти стін і складності вузлів, тому рахуємо її індивідуально за кресленнями. Фундамент, тераси та інженерні мережі — окремо.</p>
+      </div>
+      <div className="hp-price-actions"><Link className="button button-gold" href="/kontakty#estimate">Отримати розрахунок <b>→</b></Link><Link className="detail-back" href="/tsiny">Ціни та комплектації</Link>{p.relatedObject && <Link className="detail-back" href={p.relatedObject.href}>{p.relatedObject.title}</Link>}</div>
+    </section>}
     <SiteFooter/>
   </main>;
 }
