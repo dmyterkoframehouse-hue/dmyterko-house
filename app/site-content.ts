@@ -21,9 +21,9 @@ export const info = {
 };
 
 export const packages = [
-  {name:"Монтаж", note:"лише робота", price:"від 5 000", unit:"грн/м²"},
-  {name:"Каркасний комплекс", note:"робота + матеріали", price:"від 17 000", unit:"грн/м²"},
-  {name:"Теплий контур", note:"робота + матеріали", price:"від 28 000", unit:"грн/м²"},
+  {name:"Монтаж", rate:5000, note:"лише робота", price:"від 5 000", unit:"грн/м²"},
+  {name:"Каркасний комплекс", rate:17000, note:"робота + матеріали", price:"від 17 000", unit:"грн/м²"},
+  {name:"Теплий контур", rate:28000, note:"робота + матеріали", price:"від 28 000", unit:"грн/м²"},
 ];
 
 export const packageRows = [

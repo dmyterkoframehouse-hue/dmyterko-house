@@ -1,6 +1,7 @@
 import type {Metadata} from "next";
 import Link from "next/link";
 import {InnerHeader,SiteFooter} from "../components/site-chrome";
+import {publishedHouseProjects,usefulArea,fmtArea} from "../house-projects";
 
 export const metadata:Metadata={
   title:"Проєкти будинків | Dmyterko Frame House",
@@ -16,6 +17,7 @@ const selectionSteps=[
 ];
 
 export default function BuildingFormatsPage(){
+  const projects = publishedHouseProjects();
   return <main>
     <InnerHeader/>
     <section className="detail-hero turnkey-hero">
@@ -31,6 +33,16 @@ export default function BuildingFormatsPage(){
         <figcaption>Знайдіть проєкт, з якого почнеться ваш дім</figcaption>
       </figure>
     </section>
+
+    {projects.length>0 && <section className="hp-catalog">
+      <div className="detail-section-heading"><div><p className="eyebrow">Каталог</p><h2>Проєкти будинків</h2></div><p>Площа, планування та фасади кожного будинку. Будь-який проєкт адаптуємо під вашу ділянку.</p></div>
+      <div className="hp-catalog-grid">{projects.map(p=><Link className="hp-card" key={p.slug} href={`/proekty/${p.slug}`}>
+        <img src={p.render} alt={`${p.title} — візуалізація`} loading="lazy"/>
+        <div><h3>{p.title}{p.sample && <span className="hp-card-badge">зразок</span>}</h3>
+        <p>{fmtArea(p.footprint)}&nbsp;м² забудови · {fmtArea(usefulArea(p))}&nbsp;м² корисної · {p.floors}&nbsp;пов. · {p.bedrooms}&nbsp;спальні</p>
+        <b>Переглянути проєкт →</b></div>
+      </Link>)}</div>
+    </section>}
 
     <section className="detail-highlights turnkey-steps">
         <div className="detail-section-heading light">
