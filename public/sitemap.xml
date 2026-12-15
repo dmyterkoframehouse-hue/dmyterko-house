@@ -40,4 +40,9 @@
   <url><loc>https://dmyterkohouse.com.ua/tekhnolohiia</loc></url>
   <url><loc>https://dmyterkohouse.com.ua/etapy</loc></url>
   <url><loc>https://dmyterkohouse.com.ua/kontakty</loc></url>
+  <url>
+    <loc>https://dmyterkohouse.com.ua/proekty/proekt-104</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
