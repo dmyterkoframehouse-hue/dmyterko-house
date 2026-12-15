@@ -7,7 +7,7 @@ export function HouseProjectPage({project:p}:{project:HouseProject}){
   const useful = usefulArea(p);
   const priceArea = pricingArea(p);
   const specs:[string,string][] = [
-    ["Габарити будинку", `${fmtArea(p.width)} × ${fmtArea(p.length)} м`],
+    ["Габарити будинку", `${String(p.width).replace(".",",")} × ${String(p.length).replace(".",",")} м`],
     ["Кількість поверхів", String(p.floors)],
     ["Житлові кімнати", String(p.livingRooms)],
     ["Санвузли", String(p.bathrooms)],
