@@ -13,6 +13,9 @@ export const info = {
   instagram: "https://www.instagram.com/dmyterko_frame_house/",
   facebook: "https://www.facebook.com/profile.php?id=61584276672706",
   tiktok: "https://www.tiktok.com/@frame_house",
+  // Месенджери на номері phone1
+  viber: "viber://chat?number=%2B380998212995",
+  telegram: "https://t.me/+380998212995",
   workArea: "Львів та вся Львівська область",
   startPrice: "від 5 000 грн/м²",
 };
