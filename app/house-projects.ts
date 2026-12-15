@@ -77,6 +77,40 @@ export const houseProjects: HouseProject[] = [
       {label: "Фасад В–А", image: "/projects/proekt-104/fasad-v-a.webp"},
     ],
   },
+  {
+    slug: "proekt-53",
+    title: "Проєкт 53",
+    published: true,
+    lead: "Одноповерховий каркасний будинок загальною площею 53,44 м² з односкатним дахом і терасою. Кухня-вітальня 31,05 м² з панорамним склінням уздовж довгого фасаду, спальня, санвузол і ванна з лаунж-зоною. Будинок стоїть на гвинтових палях — рішення для ділянки зі схилом.",
+    render: "/projects/proekt-53/vizualizatsiia-1.webp",
+    width: 12.81,
+    length: 4.71,
+    footprint: 60.33,
+    floors: 1,
+    floorHeight: "2,60",
+    livingRooms: 1,
+    bathrooms: 2,
+    showPrice: false,
+    extraSpecs: [["Тераса", "2,445 м уздовж фасаду"], ["Дах", "односкатний, 5°"], ["Фасад", "вертикальний сайдинг під дерево"], ["Вікна", "панорамні алюмінієві"], ["Фундамент", "гвинтові палі"]],
+    gallery: [2,3,4,5,6].map(n => `/projects/proekt-53/vizualizatsiia-${n}.webp`),
+    plans: [{
+      title: "План першого поверху",
+      image: "/projects/proekt-53/plan-1-poverkh.webp",
+      rooms: [
+        {name: "Кухня-вітальня", area: 31.05},
+        {name: "Спальня", area: 11.61},
+        {name: "Санвузол", area: 5.00},
+        {name: "Ванна / лаунж-зона", area: 5.78},
+      ],
+    }],
+    facades: [
+      {label: "Фасад 1–6", image: "/projects/proekt-53/fasad-1-6.webp"},
+      {label: "Фасад 6–1", image: "/projects/proekt-53/fasad-6-1.webp"},
+      {label: "Фасад А–Г", image: "/projects/proekt-53/fasad-a-g.webp"},
+      {label: "Фасад Г–А", image: "/projects/proekt-53/fasad-g-a.webp"},
+    ],
+    relatedObject: {title: "Фотозвіт будівництва в Орявчику", href: "/obiekty/karkasnyi-budynok-oryavchyk"},
+  },
 ];
 
 export const publishedHouseProjects = () => houseProjects.filter(p => p.published);
@@ -89,6 +123,7 @@ export const floorRoomsArea = (f: FloorPlan) =>
 export const pricingArea = (p: HouseProject) =>
   Math.round((p.contourAreas ?? Array(p.floors).fill(p.footprint)).reduce((s: number, a: number) => s + a, 0) * 100) / 100;
 
+export const roomsWord = (n: number) => n % 10 === 1 && n % 100 !== 11 ? "кімната" : [2,3,4].includes(n % 10) && ![12,13,14].includes(n % 100) ? "кімнати" : "кімнат";
 export const fmtArea = (n: number) => n.toFixed(2).replace(".", ",");
 export const fmtMoney = (n: number) =>
   String(Math.round(n / 1000) * 1000).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0");
