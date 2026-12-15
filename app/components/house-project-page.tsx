@@ -35,7 +35,7 @@ export function HouseProjectPage({project:p}:{project:HouseProject}){
     </section>
 
     {p.plans.map(f=><section className="hp-plan" key={f.title}>
-      <div className="hp-plan-image"><h2>{f.title}</h2><a href={f.image} target="_blank" rel="noopener"><img src={f.image} alt={`${p.title}: ${f.title.toLowerCase()}`} loading="lazy"/></a><small>Натисніть, щоб відкрити план у повному розмірі. Площі приміщень — по внутрішньому контуру.</small></div>
+      <div className="hp-plan-image"><h2>{f.title}</h2><a href={f.image} target="_blank" rel="noopener"><img src={f.image} alt={`${p.title}: ${f.title.toLowerCase()}`} loading="lazy"/></a><small>Натисніть, щоб відкрити план у повному розмірі. Площі приміщень — по внутрішньому контуру, габарити — в міліметрах.</small></div>
       <div className="hp-expl">
         <h3>Експлікація приміщень</h3>
         <table><thead><tr><th>№</th><th>Назва</th><th>Площа, м²</th></tr></thead>
