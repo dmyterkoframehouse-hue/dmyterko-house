@@ -77,6 +77,42 @@ export const houseProjects: HouseProject[] = [
       {label: "Фасад В–А", image: "/projects/proekt-104/fasad-v-a.webp"},
     ],
   },
+  {
+    slug: "proekt-53",
+    title: "Проєкт 2",
+    published: true,
+    lead: "Одноповерховий каркасний будинок із односхилим дахом і терасою: площа забудови 60,33 м², загальна площа 53,44 м². Кухня-вітальня 31,05 м² з панорамним склінням уздовж фасаду, спальня, санвузол і ванна/лаунж-зона. Будинок стоїть на гвинтових палях — проєкт розроблено для ділянки зі схилом.",
+    render: "/projects/proekt-53/vizualizatsiia-1.webp",
+    width: 4.71,
+    length: 12.81,
+    footprint: 60.33,
+    floors: 1,
+    floorHeight: "2,60",
+    livingRooms: 1,
+    bathrooms: 1,
+    showPrice: false,
+    extraSpecs: [["Дах", "односхилий, 5°, наплавлювана рулонна покрівля"], ["Фасад", "вертикальний сайдинг під дерево"], ["Фундамент", "гвинтові палі"], ["Тераса", "дерев’яна, з виходом із кухні-вітальні"]],
+    gallery: [2,3,4,5,6].map(n => `/projects/proekt-53/vizualizatsiia-${n}.webp`),
+    plans: [
+      {
+        title: "План поверху",
+        image: "/projects/proekt-53/plan-1-poverkh.webp",
+        rooms: [
+          {name: "Кухня-вітальня", area: 31.05},
+          {name: "Спальня", area: 11.61},
+          {name: "Санвузол", area: 5.00},
+          {name: "Ванна/лаунж-зона", area: 5.78},
+        ],
+      },
+    ],
+    facades: [
+      {label: "Фасад 1–6", image: "/projects/proekt-53/fasad-1-6.webp"},
+      {label: "Фасад 6–1", image: "/projects/proekt-53/fasad-6-1.webp"},
+      {label: "Фасад А–Г", image: "/projects/proekt-53/fasad-a-h.webp"},
+      {label: "Фасад Г–А", image: "/projects/proekt-53/fasad-h-a.webp"},
+    ],
+    relatedObject: {title: "Цей будинок у будівництві: Орявчик", href: "/obiekty/karkasnyi-budynok-oryavchyk"},
+  },
 ];
 
 export const publishedHouseProjects = () => houseProjects.filter(p => p.published);
@@ -89,6 +125,11 @@ export const floorRoomsArea = (f: FloorPlan) =>
 export const pricingArea = (p: HouseProject) =>
   Math.round((p.contourAreas ?? Array(p.floors).fill(p.footprint)).reduce((s: number, a: number) => s + a, 0) * 100) / 100;
 
+export const roomsLabel = (n: number) => {
+  const m10 = n % 10, m100 = n % 100;
+  const w = m10 === 1 && m100 !== 11 ? "кімната" : m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14) ? "кімнати" : "кімнат";
+  return `${n}\u00a0${w}`;
+};
 export const fmtArea = (n: number) => n.toFixed(2).replace(".", ",");
 export const fmtMoney = (n: number) =>
   String(Math.round(n / 1000) * 1000).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0");
