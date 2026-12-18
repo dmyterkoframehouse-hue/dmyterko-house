@@ -151,6 +151,48 @@ export const houseProjects: HouseProject[] = [
     ],
     relatedObject: {title: "Цей будинок збудовано: Дорошів", href: "/obiekty/karkasnyi-budynok-doroshiv"},
   },
+  {
+    slug: "proekt-109",
+    title: "Проєкт 4",
+    published: true,
+    lead: "Одноповерховий будинок із шатровим дахом: загальна площа 108,70 м², площа забудови 129,30 м². Простора вітальня 27,37 м², окрема кухня-студія, дві спальні з гардеробом, санвузол і окремий туалет, тамбур, паливна та тераса під дахом. Проєкт архітектора, з яким ми співпрацюємо; будинок готуємо до реалізації.",
+    render: "/projects/proekt-109/vizualizatsiia-1.webp",
+    width: 10.18,
+    length: 15.85,
+    footprint: 129.30,
+    floors: 1,
+    floorHeight: "3,20",
+    livingRooms: 3,
+    bathrooms: 2,
+    showPrice: false,
+    extraSpecs: [["Дах", "шатровий, 20°, фальцева покрівля"], ["Тераса", "5,11 м², під дахом"]],
+    gallery: [2,3].map(n => `/projects/proekt-109/vizualizatsiia-${n}.webp`),
+    plans: [
+      {
+        title: "План поверху",
+        image: "/projects/proekt-109/plan-1-poverkh.webp",
+        rooms: [
+          {name: "Тамбур", area: 7.46},
+          {name: "Коридор", area: 11.18},
+          {name: "Кухня-студія", area: 9.50},
+          {name: "Вітальня", area: 27.37},
+          {name: "Спальня", area: 13.88},
+          {name: "Туалет", area: 3.35},
+          {name: "Санвузол", area: 5.08},
+          {name: "Гардероб", area: 5.28},
+          {name: "Спальня", area: 11.90},
+          {name: "Паливна", area: 8.59},
+          {name: "Тераса", area: 5.11},
+        ],
+      },
+    ],
+    facades: [
+      {label: "Фасад А–Д", image: "/projects/proekt-109/fasad-a-d.webp"},
+      {label: "Фасад Д–А", image: "/projects/proekt-109/fasad-d-a.webp"},
+      {label: "Фасад 1–5", image: "/projects/proekt-109/fasad-1-5.webp"},
+      {label: "Фасад 5–1", image: "/projects/proekt-109/fasad-5-1.webp"},
+    ],
+  },
 ];
 
 export const publishedHouseProjects = () => houseProjects.filter(p => p.published);
