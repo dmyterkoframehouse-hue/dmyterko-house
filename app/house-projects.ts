@@ -113,6 +113,44 @@ export const houseProjects: HouseProject[] = [
     ],
     relatedObject: {title: "Цей будинок у будівництві: Орявчик", href: "/obiekty/karkasnyi-budynok-oryavchyk"},
   },
+  {
+    slug: "proekt-55",
+    title: "Проєкт 3",
+    published: true,
+    lead: "Одноповерховий каркасний будинок 8 × 8 м із двоскатним дахом і Г-подібною терасою під дашком. Кухня-вітальня з холом 24 м², дві спальні, окремі ванна й туалет, вхід через коридор. Будинок за цим планом ми збудували в Дорошеві; терасу з дашком на візуалізаціях показано за ескізом.",
+    render: "/projects/proekt-55/vizualizatsiia-1.webp",
+    width: 8.0,
+    length: 8.0,
+    footprint: 64.0,
+    floors: 1,
+    floorHeight: "2,50",
+    livingRooms: 2,
+    bathrooms: 2,
+    showPrice: false,
+    extraSpecs: [["Дах", "двоскатний, 19°, металочерепиця"], ["Фасад", "горизонтальний сайдинг"], ["Тераса", "Г-подібна, ≈28 м², під дашком"]],
+    gallery: [2,3,4,5,6].map(n => `/projects/proekt-55/vizualizatsiia-${n}.webp`),
+    plans: [
+      {
+        title: "План поверху",
+        image: "/projects/proekt-55/plan-1-poverkh.webp",
+        rooms: [
+          {name: "Кухня-вітальня з холом", area: 24.02},
+          {name: "Спальня", area: 11.84},
+          {name: "Спальня", area: 9.90},
+          {name: "Ванна", area: 4.00},
+          {name: "Туалет", area: 3.00},
+          {name: "Коридор", area: 2.40},
+        ],
+      },
+    ],
+    facades: [
+      {label: "Фасад 1–2", image: "/projects/proekt-55/fasad-1-2.webp"},
+      {label: "Фасад 2–1", image: "/projects/proekt-55/fasad-2-1.webp"},
+      {label: "Фасад А–Б", image: "/projects/proekt-55/fasad-a-b.webp"},
+      {label: "Фасад Б–А", image: "/projects/proekt-55/fasad-b-a.webp"},
+    ],
+    relatedObject: {title: "Цей будинок збудовано: Дорошів", href: "/obiekty/karkasnyi-budynok-doroshiv"},
+  },
 ];
 
 export const publishedHouseProjects = () => houseProjects.filter(p => p.published);
